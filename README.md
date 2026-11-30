@@ -8,4 +8,4 @@ Most of my commits are private~
 Currently obsessed with leetcode.
 
 ### 📫 How to reach me:
-Reach out to my email *(vurya22@uw.edu)* or add me on Discord  *(rocktree)*
+Reach out to my email *(vurya22@uw.edu)*
